@@ -8,7 +8,7 @@ scheduled KPI reporting, KPI anomaly monitoring and customer analytics.
 > integrations (SMTP, Microsoft Teams, Power BI REST, PySpark/Fabric) are interfaces, dry-run defaults or
 > documented stubs and were **not exercised against real services**.
 
-Author: [YOUR NAME] | [LINKEDIN_URL] | [EMAIL] | Portfolio: https://rawatneeraj005.github.io/portfolio-website/
+Author: Neeraj Rawat | [LINKEDIN_URL] | [EMAIL] | Portfolio: https://rawatneeraj005.github.io/portfolio-website/
 
 | Sub-project | What it automates | Docs |
 |---|---|---|
