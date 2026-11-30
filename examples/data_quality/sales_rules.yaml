@@ -1,0 +1,74 @@
+# Data quality rules for the synthetic sales datasets.
+# Paths are relative to this file. severity: error -> fails the run and quarantines rows;
+# warning -> reported only.
+datasets:
+  orders:
+    path: ../../data/sample/orders_sample.csv
+    rules:
+      - name: orders_customer_not_null
+        type: not_null
+        column: customer_id
+      - name: orders_pk_unique
+        type: unique
+        columns: [order_id, order_line]
+      - name: orders_quantity_range
+        type: range
+        column: quantity
+        min: 1
+        max: 100
+      - name: orders_revenue_non_negative
+        type: range
+        column: revenue
+        min: 0
+      - name: orders_id_format
+        type: regex
+        column: order_id
+        pattern: "O\\d{6}"
+      - name: orders_region_allowed
+        type: allowed_values
+        column: region
+        values: [Northeast, Southeast, Midwest, West]
+      - name: orders_product_fk
+        type: referential_integrity
+        column: product_id
+        reference_dataset: products
+        reference_column: product_id
+      - name: orders_customer_fk
+        type: referential_integrity
+        column: customer_id
+        reference_dataset: customers
+        reference_column: customer_id
+      - name: orders_freshness
+        type: freshness
+        column: updated_at
+        max_age_hours: 36
+      - name: orders_row_count_drift
+        type: row_count_drift
+        max_pct_change: 25
+        severity: warning
+  customers:
+    path: ../../data/sample/customers_sample.csv
+    rules:
+      - name: customers_pk_unique
+        type: unique
+        column: customer_id
+      - name: customers_email_format
+        type: regex
+        column: email
+        pattern: "[^@\\s]+@[^@\\s]+\\.[a-z]{2,}"
+      - name: customers_segment_allowed
+        type: allowed_values
+        column: segment
+        values: [Consumer, Small Business, Corporate]
+        severity: warning
+  products:
+    path: ../../data/sample/products_sample.csv
+    rules:
+      - name: products_pk_unique
+        type: unique
+        column: product_id
+      - name: products_price_range
+        type: range
+        column: unit_price
+        min: 0
+        inclusive: false

@@ -1,0 +1,7 @@
+order_id,order_line,order_date,customer_id,region,product_id,category,quantity,unit_price,discount_pct,revenue,cost,updated_at,_dq_failed_rules,_dq_run_ts
+O005596,2,2025-12-01,,Midwest,P031,Electronics,1,85.6,0.05,81.32,52.17,2025-12-01 12:00:00,orders_customer_not_null,2026-01-01T06:00:00
+O005600,2,2025-12-02,C00251,West,P021,Electronics,1,113.48,0.0,113.48,76.04,2025-12-02 17:00:00,orders_pk_unique,2026-01-01T06:00:00
+O005606,1,2025-12-02,C00171,Southeast,P014,Sports,-2,19.89,0.2,15.91,13.51,2025-12-02 12:00:00,orders_quantity_range,2026-01-01T06:00:00
+ORDER-30,3,2025-12-02,C00120,Southeast,P034,Sports,2,63.46,0.05,120.57,60.18,2025-12-02 20:00:00,orders_id_format,2026-01-01T06:00:00
+O005618,1,2025-12-03,C00283,Southeast,P999,Sports,1,19.89,0.0,19.89,13.51,2025-12-03 20:00:00,orders_product_fk,2026-01-01T06:00:00
+O005600,2,2025-12-02,C00251,West,P021,Electronics,1,113.48,0.0,113.48,76.04,2025-12-02 17:00:00,orders_pk_unique,2026-01-01T06:00:00

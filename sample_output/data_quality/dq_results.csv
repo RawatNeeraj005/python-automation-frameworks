@@ -1,0 +1,16 @@
+run_ts,dataset,rule_name,rule_type,column,severity,rows_checked,rows_failed,pass_rate_pct,status,details
+2026-01-01T06:00:00,orders,orders_customer_not_null,not_null,customer_id,error,632,1,99.84,FAIL,
+2026-01-01T06:00:00,orders,orders_pk_unique,unique,"order_id,order_line",error,632,2,99.68,FAIL,"key: order_id, order_line"
+2026-01-01T06:00:00,orders,orders_quantity_range,range,quantity,error,632,1,99.84,FAIL,"min=1, max=100"
+2026-01-01T06:00:00,orders,orders_revenue_non_negative,range,revenue,error,632,0,100.0,PASS,"min=0, max=None"
+2026-01-01T06:00:00,orders,orders_id_format,regex,order_id,error,632,1,99.84,FAIL,pattern=O\d{6}
+2026-01-01T06:00:00,orders,orders_region_allowed,allowed_values,region,error,632,0,100.0,PASS,4 allowed values
+2026-01-01T06:00:00,orders,orders_product_fk,referential_integrity,product_id,error,632,1,99.84,FAIL,-> products.product_id
+2026-01-01T06:00:00,orders,orders_customer_fk,referential_integrity,customer_id,error,632,0,100.0,PASS,-> customers.customer_id
+2026-01-01T06:00:00,orders,orders_freshness,freshness,updated_at,error,1,0,100.0,PASS,"latest=2025-12-31 21:00, age=9.0h, limit=36h"
+2026-01-01T06:00:00,orders,orders_row_count_drift,row_count_drift,,warning,1,0,100.0,PASS,"rows=632, no baseline yet (first run)"
+2026-01-01T06:00:00,customers,customers_pk_unique,unique,customer_id,error,400,0,100.0,PASS,key: customer_id
+2026-01-01T06:00:00,customers,customers_email_format,regex,email,error,400,1,99.75,FAIL,"pattern=[^@\s]+@[^@\s]+\.[a-z]{2,}"
+2026-01-01T06:00:00,customers,customers_segment_allowed,allowed_values,segment,warning,400,0,100.0,PASS,3 allowed values
+2026-01-01T06:00:00,products,products_pk_unique,unique,product_id,error,40,0,100.0,PASS,key: product_id
+2026-01-01T06:00:00,products,products_price_range,range,unit_price,error,40,0,100.0,PASS,"min=0, max=None"

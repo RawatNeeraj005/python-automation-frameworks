@@ -1,0 +1,2 @@
+customer_id,region,segment,email,signup_date,_dq_failed_rules,_dq_run_ts
+C00006,Northeast,Consumer,not-an-email,2025-07-25,customers_email_format,2026-01-01T06:00:00

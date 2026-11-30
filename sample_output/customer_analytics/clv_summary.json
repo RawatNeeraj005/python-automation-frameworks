@@ -1,0 +1,18 @@
+{
+  "simple_clv": {
+    "avg_order_value": 27.74,
+    "purchases_per_year": 3.94,
+    "gross_margin": 0.35,
+    "annual_churn": 0.4868,
+    "expected_lifespan_years": 2.05,
+    "clv": 78.62
+  },
+  "bgnbd_note": "BG/NBD skipped: optional package 'lifetimes' is not installed (pip install lifetimes). The simple CLV model was used instead.",
+  "cleaning": {
+    "input_rows": 3826,
+    "cancelled_rows": 117,
+    "missing_customer_rows": 185,
+    "non_positive_price_rows": 0,
+    "clean_rows": 3524
+  }
+}

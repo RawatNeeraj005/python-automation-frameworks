@@ -1,0 +1,401 @@
+customer_id,region,segment,email,signup_date
+C00001,West,Small Business,customer00001@example.com,2024-12-11
+C00002,Southeast,Small Business,customer00002@example.com,2025-08-17
+C00003,West,Consumer,customer00003@example.com,2025-04-23
+C00004,West,Consumer,customer00004@example.com,2024-03-15
+C00005,Midwest,Consumer,customer00005@example.com,2024-04-25
+C00006,Northeast,Consumer,customer00006@example.com,2025-07-25
+C00007,Southeast,Consumer,customer00007@example.com,2024-01-01
+C00008,Midwest,Consumer,customer00008@example.com,2025-06-04
+C00009,Southeast,Corporate,customer00009@example.com,2025-05-13
+C00010,Northeast,Consumer,customer00010@example.com,2024-08-12
+C00011,Northeast,Small Business,customer00011@example.com,2024-04-26
+C00012,West,Consumer,customer00012@example.com,2024-04-12
+C00013,Southeast,Small Business,customer00013@example.com,2024-03-31
+C00014,Midwest,Consumer,customer00014@example.com,2024-07-26
+C00015,Southeast,Consumer,customer00015@example.com,2024-09-07
+C00016,West,Small Business,customer00016@example.com,2024-10-15
+C00017,Northeast,Consumer,customer00017@example.com,2025-11-26
+C00018,Southeast,Consumer,customer00018@example.com,2025-05-09
+C00019,Midwest,Small Business,customer00019@example.com,2024-12-09
+C00020,West,Consumer,customer00020@example.com,2025-11-19
+C00021,Southeast,Consumer,customer00021@example.com,2024-03-10
+C00022,Midwest,Consumer,customer00022@example.com,2024-02-14
+C00023,West,Corporate,customer00023@example.com,2024-12-01
+C00024,Midwest,Consumer,customer00024@example.com,2024-01-07
+C00025,West,Small Business,customer00025@example.com,2024-01-05
+C00026,West,Consumer,customer00026@example.com,2024-09-15
+C00027,Northeast,Small Business,customer00027@example.com,2024-08-10
+C00028,Southeast,Consumer,customer00028@example.com,2025-09-06
+C00029,Northeast,Consumer,customer00029@example.com,2024-12-15
+C00030,Southeast,Consumer,customer00030@example.com,2024-09-15
+C00031,Northeast,Consumer,customer00031@example.com,2024-09-02
+C00032,Midwest,Small Business,customer00032@example.com,2024-03-27
+C00033,Northeast,Consumer,customer00033@example.com,2024-01-01
+C00034,West,Consumer,customer00034@example.com,2024-02-29
+C00035,Midwest,Small Business,customer00035@example.com,2025-02-06
+C00036,Southeast,Consumer,customer00036@example.com,2024-03-03
+C00037,Southeast,Consumer,customer00037@example.com,2024-06-06
+C00038,Midwest,Consumer,customer00038@example.com,2024-01-01
+C00039,Southeast,Consumer,customer00039@example.com,2025-06-13
+C00040,Northeast,Small Business,customer00040@example.com,2024-02-12
+C00041,Northeast,Consumer,customer00041@example.com,2024-04-06
+C00042,Midwest,Small Business,customer00042@example.com,2025-08-01
+C00043,Midwest,Consumer,customer00043@example.com,2024-09-11
+C00044,West,Small Business,customer00044@example.com,2025-06-29
+C00045,Northeast,Consumer,customer00045@example.com,2024-12-24
+C00046,Northeast,Small Business,customer00046@example.com,2025-03-23
+C00047,Midwest,Consumer,customer00047@example.com,2024-01-20
+C00048,Midwest,Consumer,customer00048@example.com,2024-10-05
+C00049,West,Consumer,customer00049@example.com,2024-09-10
+C00050,Northeast,Corporate,customer00050@example.com,2025-07-23
+C00051,Midwest,Small Business,customer00051@example.com,2024-05-31
+C00052,West,Consumer,customer00052@example.com,2024-11-19
+C00053,West,Small Business,customer00053@example.com,2024-01-11
+C00054,Southeast,Consumer,customer00054@example.com,2024-06-17
+C00055,Southeast,Consumer,customer00055@example.com,2024-05-08
+C00056,Southeast,Small Business,customer00056@example.com,2024-02-10
+C00057,Northeast,Consumer,customer00057@example.com,2025-05-31
+C00058,Midwest,Consumer,customer00058@example.com,2024-06-12
+C00059,Midwest,Consumer,customer00059@example.com,2025-11-08
+C00060,Midwest,Consumer,customer00060@example.com,2024-11-13
+C00061,West,Consumer,customer00061@example.com,2024-11-25
+C00062,Midwest,Consumer,customer00062@example.com,2024-12-22
+C00063,West,Consumer,customer00063@example.com,2025-01-24
+C00064,Northeast,Consumer,customer00064@example.com,2024-02-10
+C00065,West,Consumer,customer00065@example.com,2024-07-23
+C00066,Midwest,Consumer,customer00066@example.com,2024-03-23
+C00067,Southeast,Small Business,customer00067@example.com,2024-06-27
+C00068,Midwest,Corporate,customer00068@example.com,2024-01-22
+C00069,Northeast,Consumer,customer00069@example.com,2025-10-28
+C00070,West,Consumer,customer00070@example.com,2024-03-10
+C00071,Midwest,Consumer,customer00071@example.com,2025-01-20
+C00072,Northeast,Consumer,customer00072@example.com,2024-04-25
+C00073,West,Consumer,customer00073@example.com,2025-07-26
+C00074,Southeast,Small Business,customer00074@example.com,2025-01-12
+C00075,Northeast,Consumer,customer00075@example.com,2024-02-03
+C00076,Midwest,Small Business,customer00076@example.com,2025-06-27
+C00077,Northeast,Consumer,customer00077@example.com,2025-10-04
+C00078,Midwest,Consumer,customer00078@example.com,2025-08-24
+C00079,West,Small Business,customer00079@example.com,2024-10-28
+C00080,Northeast,Small Business,customer00080@example.com,2024-02-08
+C00081,West,Consumer,customer00081@example.com,2024-02-29
+C00082,Midwest,Consumer,customer00082@example.com,2025-09-17
+C00083,Southeast,Consumer,customer00083@example.com,2024-10-14
+C00084,Northeast,Small Business,customer00084@example.com,2024-02-23
+C00085,Northeast,Consumer,customer00085@example.com,2025-08-04
+C00086,Northeast,Consumer,customer00086@example.com,2024-12-25
+C00087,Southeast,Small Business,customer00087@example.com,2024-10-27
+C00088,West,Consumer,customer00088@example.com,2024-06-10
+C00089,Midwest,Consumer,customer00089@example.com,2024-07-03
+C00090,Northeast,Corporate,customer00090@example.com,2024-03-23
+C00091,Midwest,Consumer,customer00091@example.com,2024-01-06
+C00092,Southeast,Consumer,customer00092@example.com,2025-07-28
+C00093,West,Consumer,customer00093@example.com,2024-08-11
+C00094,West,Consumer,customer00094@example.com,2024-10-10
+C00095,West,Consumer,customer00095@example.com,2024-05-08
+C00096,Midwest,Consumer,customer00096@example.com,2025-03-31
+C00097,Northeast,Corporate,customer00097@example.com,2024-01-03
+C00098,Midwest,Consumer,customer00098@example.com,2024-06-07
+C00099,Southeast,Consumer,customer00099@example.com,2024-01-04
+C00100,West,Consumer,customer00100@example.com,2024-01-31
+C00101,Northeast,Consumer,customer00101@example.com,2025-10-27
+C00102,Southeast,Small Business,customer00102@example.com,2025-01-08
+C00103,West,Consumer,customer00103@example.com,2024-07-15
+C00104,Midwest,Small Business,customer00104@example.com,2024-09-22
+C00105,Northeast,Consumer,customer00105@example.com,2025-07-24
+C00106,West,Consumer,customer00106@example.com,2024-05-21
+C00107,Southeast,Consumer,customer00107@example.com,2024-11-13
+C00108,Midwest,Consumer,customer00108@example.com,2025-01-30
+C00109,Midwest,Consumer,customer00109@example.com,2024-05-28
+C00110,Midwest,Consumer,customer00110@example.com,2024-09-18
+C00111,Southeast,Small Business,customer00111@example.com,2025-04-13
+C00112,Southeast,Consumer,customer00112@example.com,2025-08-29
+C00113,Northeast,Consumer,customer00113@example.com,2024-02-11
+C00114,Midwest,Small Business,customer00114@example.com,2025-09-23
+C00115,Southeast,Consumer,customer00115@example.com,2024-01-01
+C00116,Southeast,Consumer,customer00116@example.com,2025-04-02
+C00117,Northeast,Consumer,customer00117@example.com,2025-05-25
+C00118,Midwest,Consumer,customer00118@example.com,2024-02-05
+C00119,West,Consumer,customer00119@example.com,2024-07-08
+C00120,Southeast,Consumer,customer00120@example.com,2025-05-30
+C00121,Southeast,Consumer,customer00121@example.com,2024-01-02
+C00122,Southeast,Small Business,customer00122@example.com,2024-12-14
+C00123,Northeast,Corporate,customer00123@example.com,2025-05-09
+C00124,West,Consumer,customer00124@example.com,2024-09-14
+C00125,West,Consumer,customer00125@example.com,2025-03-08
+C00126,Midwest,Consumer,customer00126@example.com,2024-03-16
+C00127,Northeast,Small Business,customer00127@example.com,2024-03-02
+C00128,Southeast,Corporate,customer00128@example.com,2024-06-02
+C00129,Northeast,Consumer,customer00129@example.com,2024-02-23
+C00130,West,Consumer,customer00130@example.com,2024-05-22
+C00131,West,Consumer,customer00131@example.com,2025-10-08
+C00132,Southeast,Consumer,customer00132@example.com,2024-10-30
+C00133,Southeast,Corporate,customer00133@example.com,2024-05-18
+C00134,West,Consumer,customer00134@example.com,2024-04-09
+C00135,Northeast,Consumer,customer00135@example.com,2025-10-12
+C00136,West,Consumer,customer00136@example.com,2024-07-26
+C00137,West,Consumer,customer00137@example.com,2025-11-10
+C00138,Southeast,Small Business,customer00138@example.com,2024-09-16
+C00139,West,Consumer,customer00139@example.com,2024-09-20
+C00140,Midwest,Consumer,customer00140@example.com,2025-08-17
+C00141,West,Consumer,customer00141@example.com,2025-03-24
+C00142,Northeast,Corporate,customer00142@example.com,2024-11-05
+C00143,Midwest,Small Business,customer00143@example.com,2024-07-14
+C00144,Southeast,Consumer,customer00144@example.com,2025-07-30
+C00145,West,Small Business,customer00145@example.com,2024-07-03
+C00146,West,Consumer,customer00146@example.com,2025-09-12
+C00147,Southeast,Small Business,customer00147@example.com,2024-01-13
+C00148,Midwest,Consumer,customer00148@example.com,2024-07-16
+C00149,Southeast,Small Business,customer00149@example.com,2024-09-19
+C00150,Midwest,Consumer,customer00150@example.com,2025-10-11
+C00151,West,Consumer,customer00151@example.com,2024-03-29
+C00152,Midwest,Consumer,customer00152@example.com,2025-05-21
+C00153,West,Consumer,customer00153@example.com,2025-01-24
+C00154,Midwest,Consumer,customer00154@example.com,2025-03-01
+C00155,Southeast,Consumer,customer00155@example.com,2024-12-15
+C00156,Midwest,Consumer,customer00156@example.com,2025-11-01
+C00157,Southeast,Consumer,customer00157@example.com,2024-05-14
+C00158,Southeast,Consumer,customer00158@example.com,2024-06-24
+C00159,Northeast,Consumer,customer00159@example.com,2024-03-04
+C00160,Northeast,Consumer,customer00160@example.com,2024-01-08
+C00161,Southeast,Consumer,customer00161@example.com,2024-03-09
+C00162,Southeast,Consumer,customer00162@example.com,2025-09-05
+C00163,Midwest,Consumer,customer00163@example.com,2025-06-23
+C00164,Southeast,Consumer,customer00164@example.com,2024-01-27
+C00165,Northeast,Consumer,customer00165@example.com,2024-11-24
+C00166,Southeast,Small Business,customer00166@example.com,2024-08-20
+C00167,Midwest,Consumer,customer00167@example.com,2024-11-17
+C00168,West,Consumer,customer00168@example.com,2025-01-09
+C00169,Midwest,Small Business,customer00169@example.com,2024-04-28
+C00170,Southeast,Consumer,customer00170@example.com,2025-10-21
+C00171,Southeast,Small Business,customer00171@example.com,2024-08-10
+C00172,Southeast,Corporate,customer00172@example.com,2024-12-14
+C00173,West,Consumer,customer00173@example.com,2024-12-20
+C00174,Southeast,Small Business,customer00174@example.com,2024-02-25
+C00175,Northeast,Consumer,customer00175@example.com,2024-01-11
+C00176,Midwest,Consumer,customer00176@example.com,2024-07-03
+C00177,West,Consumer,customer00177@example.com,2025-04-12
+C00178,West,Consumer,customer00178@example.com,2025-05-30
+C00179,Southeast,Corporate,customer00179@example.com,2025-03-12
+C00180,West,Consumer,customer00180@example.com,2024-01-27
+C00181,West,Small Business,customer00181@example.com,2025-09-03
+C00182,Southeast,Consumer,customer00182@example.com,2025-05-17
+C00183,Southeast,Consumer,customer00183@example.com,2025-07-29
+C00184,Southeast,Corporate,customer00184@example.com,2024-09-21
+C00185,Southeast,Consumer,customer00185@example.com,2025-09-05
+C00186,West,Consumer,customer00186@example.com,2024-01-08
+C00187,Southeast,Corporate,customer00187@example.com,2024-01-04
+C00188,Southeast,Consumer,customer00188@example.com,2024-01-03
+C00189,West,Consumer,customer00189@example.com,2024-03-29
+C00190,Midwest,Consumer,customer00190@example.com,2024-03-27
+C00191,Northeast,Corporate,customer00191@example.com,2024-02-26
+C00192,Northeast,Consumer,customer00192@example.com,2024-10-25
+C00193,Northeast,Corporate,customer00193@example.com,2024-01-06
+C00194,West,Consumer,customer00194@example.com,2024-11-13
+C00195,Northeast,Consumer,customer00195@example.com,2024-02-17
+C00196,Southeast,Consumer,customer00196@example.com,2025-01-25
+C00197,Midwest,Consumer,customer00197@example.com,2024-01-03
+C00198,Southeast,Consumer,customer00198@example.com,2024-05-01
+C00199,Northeast,Small Business,customer00199@example.com,2025-09-28
+C00200,Northeast,Consumer,customer00200@example.com,2024-10-03
+C00201,West,Corporate,customer00201@example.com,2025-05-26
+C00202,Southeast,Consumer,customer00202@example.com,2025-01-08
+C00203,Southeast,Small Business,customer00203@example.com,2024-11-30
+C00204,West,Consumer,customer00204@example.com,2024-02-28
+C00205,Southeast,Small Business,customer00205@example.com,2024-10-31
+C00206,West,Small Business,customer00206@example.com,2024-01-06
+C00207,Northeast,Corporate,customer00207@example.com,2025-05-17
+C00208,Southeast,Consumer,customer00208@example.com,2025-10-20
+C00209,West,Consumer,customer00209@example.com,2025-07-06
+C00210,West,Corporate,customer00210@example.com,2024-01-08
+C00211,Midwest,Corporate,customer00211@example.com,2024-05-17
+C00212,Southeast,Consumer,customer00212@example.com,2024-05-05
+C00213,West,Corporate,customer00213@example.com,2024-01-27
+C00214,Southeast,Consumer,customer00214@example.com,2024-12-13
+C00215,Midwest,Consumer,customer00215@example.com,2025-05-13
+C00216,Midwest,Small Business,customer00216@example.com,2024-05-03
+C00217,Southeast,Consumer,customer00217@example.com,2025-07-15
+C00218,Northeast,Consumer,customer00218@example.com,2025-05-13
+C00219,Midwest,Consumer,customer00219@example.com,2024-02-02
+C00220,Southeast,Consumer,customer00220@example.com,2025-04-15
+C00221,Midwest,Consumer,customer00221@example.com,2025-08-03
+C00222,Midwest,Consumer,customer00222@example.com,2024-03-02
+C00223,West,Small Business,customer00223@example.com,2024-10-31
+C00224,West,Consumer,customer00224@example.com,2024-12-23
+C00225,Midwest,Consumer,customer00225@example.com,2024-11-28
+C00226,Northeast,Small Business,customer00226@example.com,2024-01-21
+C00227,Northeast,Consumer,customer00227@example.com,2025-01-11
+C00228,Midwest,Consumer,customer00228@example.com,2024-12-17
+C00229,Midwest,Consumer,customer00229@example.com,2025-06-07
+C00230,West,Consumer,customer00230@example.com,2025-05-19
+C00231,Southeast,Small Business,customer00231@example.com,2024-05-10
+C00232,Southeast,Consumer,customer00232@example.com,2025-03-05
+C00233,Northeast,Consumer,customer00233@example.com,2025-07-19
+C00234,Northeast,Consumer,customer00234@example.com,2025-08-13
+C00235,Northeast,Consumer,customer00235@example.com,2024-02-15
+C00236,Midwest,Consumer,customer00236@example.com,2024-01-04
+C00237,Midwest,Consumer,customer00237@example.com,2025-01-02
+C00238,Northeast,Small Business,customer00238@example.com,2024-03-10
+C00239,Southeast,Consumer,customer00239@example.com,2024-10-23
+C00240,Midwest,Consumer,customer00240@example.com,2025-10-04
+C00241,Southeast,Consumer,customer00241@example.com,2024-06-12
+C00242,Southeast,Consumer,customer00242@example.com,2024-03-29
+C00243,Southeast,Consumer,customer00243@example.com,2024-08-03
+C00244,Midwest,Consumer,customer00244@example.com,2025-01-07
+C00245,West,Consumer,customer00245@example.com,2024-01-23
+C00246,Southeast,Consumer,customer00246@example.com,2024-06-13
+C00247,Southeast,Consumer,customer00247@example.com,2024-02-04
+C00248,Southeast,Consumer,customer00248@example.com,2025-01-12
+C00249,Northeast,Small Business,customer00249@example.com,2025-06-13
+C00250,Midwest,Consumer,customer00250@example.com,2024-06-10
+C00251,West,Corporate,customer00251@example.com,2024-06-07
+C00252,Midwest,Consumer,customer00252@example.com,2024-10-04
+C00253,Northeast,Consumer,customer00253@example.com,2024-03-10
+C00254,Northeast,Consumer,customer00254@example.com,2024-03-27
+C00255,Northeast,Corporate,customer00255@example.com,2024-05-12
+C00256,West,Consumer,customer00256@example.com,2024-08-04
+C00257,Southeast,Consumer,customer00257@example.com,2024-01-17
+C00258,Southeast,Corporate,customer00258@example.com,2025-04-02
+C00259,West,Corporate,customer00259@example.com,2024-11-04
+C00260,Southeast,Consumer,customer00260@example.com,2024-04-24
+C00261,Northeast,Consumer,customer00261@example.com,2024-01-16
+C00262,Southeast,Consumer,customer00262@example.com,2025-04-11
+C00263,Southeast,Small Business,customer00263@example.com,2024-02-03
+C00264,Northeast,Consumer,customer00264@example.com,2024-02-04
+C00265,Midwest,Consumer,customer00265@example.com,2024-02-03
+C00266,Southeast,Consumer,customer00266@example.com,2024-01-17
+C00267,West,Consumer,customer00267@example.com,2025-08-27
+C00268,West,Consumer,customer00268@example.com,2024-04-07
+C00269,Southeast,Consumer,customer00269@example.com,2024-04-28
+C00270,Midwest,Consumer,customer00270@example.com,2025-06-15
+C00271,West,Consumer,customer00271@example.com,2024-12-07
+C00272,Northeast,Consumer,customer00272@example.com,2024-02-26
+C00273,Northeast,Consumer,customer00273@example.com,2024-07-19
+C00274,Northeast,Corporate,customer00274@example.com,2025-08-04
+C00275,Northeast,Consumer,customer00275@example.com,2024-06-09
+C00276,Southeast,Consumer,customer00276@example.com,2025-02-23
+C00277,West,Small Business,customer00277@example.com,2024-01-22
+C00278,West,Consumer,customer00278@example.com,2025-03-10
+C00279,Southeast,Consumer,customer00279@example.com,2025-04-23
+C00280,Southeast,Corporate,customer00280@example.com,2025-06-09
+C00281,West,Small Business,customer00281@example.com,2025-01-22
+C00282,West,Consumer,customer00282@example.com,2024-06-07
+C00283,Southeast,Consumer,customer00283@example.com,2024-01-12
+C00284,Midwest,Consumer,customer00284@example.com,2024-09-18
+C00285,Midwest,Consumer,customer00285@example.com,2025-04-06
+C00286,Midwest,Consumer,customer00286@example.com,2024-02-28
+C00287,West,Consumer,customer00287@example.com,2024-04-06
+C00288,West,Consumer,customer00288@example.com,2024-10-01
+C00289,Southeast,Consumer,customer00289@example.com,2025-03-29
+C00290,West,Consumer,customer00290@example.com,2025-08-17
+C00291,Northeast,Consumer,customer00291@example.com,2024-02-01
+C00292,Southeast,Corporate,customer00292@example.com,2024-02-25
+C00293,Northeast,Consumer,customer00293@example.com,2025-05-15
+C00294,Southeast,Consumer,customer00294@example.com,2024-12-28
+C00295,West,Consumer,customer00295@example.com,2025-03-04
+C00296,Southeast,Small Business,customer00296@example.com,2025-11-27
+C00297,Northeast,Consumer,customer00297@example.com,2025-09-29
+C00298,Southeast,Consumer,customer00298@example.com,2025-06-25
+C00299,Northeast,Consumer,customer00299@example.com,2025-04-24
+C00300,Northeast,Consumer,customer00300@example.com,2024-06-22
+C00301,Southeast,Consumer,customer00301@example.com,2024-12-25
+C00302,Southeast,Consumer,customer00302@example.com,2024-02-25
+C00303,Northeast,Corporate,customer00303@example.com,2025-04-08
+C00304,Midwest,Small Business,customer00304@example.com,2025-04-06
+C00305,Southeast,Consumer,customer00305@example.com,2025-03-04
+C00306,Northeast,Consumer,customer00306@example.com,2024-07-26
+C00307,West,Consumer,customer00307@example.com,2024-06-11
+C00308,Northeast,Small Business,customer00308@example.com,2024-07-09
+C00309,Southeast,Consumer,customer00309@example.com,2024-01-05
+C00310,Northeast,Consumer,customer00310@example.com,2025-06-27
+C00311,West,Consumer,customer00311@example.com,2024-10-06
+C00312,Southeast,Small Business,customer00312@example.com,2024-06-17
+C00313,West,Small Business,customer00313@example.com,2024-10-10
+C00314,West,Consumer,customer00314@example.com,2025-03-05
+C00315,Northeast,Consumer,customer00315@example.com,2024-06-13
+C00316,Northeast,Consumer,customer00316@example.com,2025-06-13
+C00317,Northeast,Small Business,customer00317@example.com,2025-09-09
+C00318,Northeast,Corporate,customer00318@example.com,2024-06-17
+C00319,Southeast,Consumer,customer00319@example.com,2024-02-05
+C00320,Northeast,Small Business,customer00320@example.com,2025-04-09
+C00321,West,Consumer,customer00321@example.com,2025-11-23
+C00322,Southeast,Consumer,customer00322@example.com,2024-02-09
+C00323,West,Consumer,customer00323@example.com,2025-02-25
+C00324,Northeast,Consumer,customer00324@example.com,2025-06-08
+C00325,Northeast,Consumer,customer00325@example.com,2025-09-10
+C00326,Southeast,Consumer,customer00326@example.com,2024-01-31
+C00327,Northeast,Small Business,customer00327@example.com,2024-01-20
+C00328,Northeast,Consumer,customer00328@example.com,2025-11-18
+C00329,Northeast,Small Business,customer00329@example.com,2024-01-28
+C00330,Southeast,Small Business,customer00330@example.com,2024-02-22
+C00331,West,Consumer,customer00331@example.com,2024-11-01
+C00332,West,Consumer,customer00332@example.com,2024-07-27
+C00333,Midwest,Corporate,customer00333@example.com,2025-03-31
+C00334,Northeast,Consumer,customer00334@example.com,2024-02-28
+C00335,Southeast,Consumer,customer00335@example.com,2025-09-04
+C00336,Midwest,Consumer,customer00336@example.com,2024-03-11
+C00337,Northeast,Corporate,customer00337@example.com,2025-04-17
+C00338,Southeast,Consumer,customer00338@example.com,2024-01-13
+C00339,West,Consumer,customer00339@example.com,2024-08-16
+C00340,Southeast,Consumer,customer00340@example.com,2024-01-05
+C00341,Southeast,Consumer,customer00341@example.com,2024-05-03
+C00342,West,Consumer,customer00342@example.com,2024-05-02
+C00343,Midwest,Corporate,customer00343@example.com,2025-03-03
+C00344,Northeast,Corporate,customer00344@example.com,2024-08-02
+C00345,Midwest,Consumer,customer00345@example.com,2024-01-10
+C00346,West,Consumer,customer00346@example.com,2025-11-26
+C00347,Northeast,Consumer,customer00347@example.com,2025-08-09
+C00348,West,Small Business,customer00348@example.com,2025-09-06
+C00349,Midwest,Consumer,customer00349@example.com,2024-03-26
+C00350,Midwest,Small Business,customer00350@example.com,2024-06-22
+C00351,Southeast,Consumer,customer00351@example.com,2024-03-16
+C00352,Northeast,Consumer,customer00352@example.com,2024-01-31
+C00353,Northeast,Small Business,customer00353@example.com,2024-01-05
+C00354,Midwest,Consumer,customer00354@example.com,2024-09-06
+C00355,West,Consumer,customer00355@example.com,2024-01-31
+C00356,Midwest,Consumer,customer00356@example.com,2024-02-21
+C00357,Southeast,Consumer,customer00357@example.com,2025-07-12
+C00358,West,Corporate,customer00358@example.com,2024-08-23
+C00359,West,Consumer,customer00359@example.com,2024-02-25
+C00360,Northeast,Consumer,customer00360@example.com,2025-01-18
+C00361,Northeast,Consumer,customer00361@example.com,2024-04-05
+C00362,West,Consumer,customer00362@example.com,2024-09-24
+C00363,Northeast,Consumer,customer00363@example.com,2024-04-15
+C00364,West,Consumer,customer00364@example.com,2024-09-16
+C00365,Northeast,Consumer,customer00365@example.com,2024-12-14
+C00366,Northeast,Consumer,customer00366@example.com,2024-10-01
+C00367,Southeast,Consumer,customer00367@example.com,2024-06-23
+C00368,Southeast,Consumer,customer00368@example.com,2025-05-07
+C00369,Southeast,Consumer,customer00369@example.com,2025-07-25
+C00370,Northeast,Consumer,customer00370@example.com,2024-02-23
+C00371,West,Consumer,customer00371@example.com,2024-02-05
+C00372,West,Corporate,customer00372@example.com,2024-01-27
+C00373,Midwest,Corporate,customer00373@example.com,2025-11-09
+C00374,West,Consumer,customer00374@example.com,2025-10-01
+C00375,West,Consumer,customer00375@example.com,2024-03-18
+C00376,West,Small Business,customer00376@example.com,2025-10-30
+C00377,Southeast,Consumer,customer00377@example.com,2024-03-07
+C00378,Midwest,Small Business,customer00378@example.com,2024-09-09
+C00379,West,Consumer,customer00379@example.com,2024-09-02
+C00380,Midwest,Small Business,customer00380@example.com,2025-09-04
+C00381,West,Consumer,customer00381@example.com,2024-01-06
+C00382,Midwest,Consumer,customer00382@example.com,2024-05-03
+C00383,Southeast,Corporate,customer00383@example.com,2024-11-21
+C00384,Midwest,Consumer,customer00384@example.com,2024-01-12
+C00385,Northeast,Small Business,customer00385@example.com,2024-03-21
+C00386,West,Consumer,customer00386@example.com,2024-08-10
+C00387,West,Consumer,customer00387@example.com,2025-08-01
+C00388,Midwest,Consumer,customer00388@example.com,2025-04-09
+C00389,West,Consumer,customer00389@example.com,2025-06-12
+C00390,Southeast,Consumer,customer00390@example.com,2025-04-09
+C00391,Southeast,Consumer,customer00391@example.com,2025-02-20
+C00392,Midwest,Consumer,customer00392@example.com,2025-07-02
+C00393,Southeast,Consumer,customer00393@example.com,2025-01-28
+C00394,Northeast,Corporate,customer00394@example.com,2025-03-17
+C00395,Southeast,Corporate,customer00395@example.com,2024-04-25
+C00396,Midwest,Small Business,customer00396@example.com,2024-02-18
+C00397,Southeast,Small Business,customer00397@example.com,2025-04-05
+C00398,Midwest,Consumer,customer00398@example.com,2024-02-17
+C00399,Midwest,Corporate,customer00399@example.com,2025-09-09
+C00400,Southeast,Consumer,customer00400@example.com,2024-11-18

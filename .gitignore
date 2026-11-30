@@ -1,0 +1,25 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python build / cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Local run outputs (sample_output/ is committed on purpose)
+output/
+*.db
+
+# Secrets - never commit
+.env
+*.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

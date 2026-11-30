@@ -1,0 +1,23 @@
+# KPI monitor configuration. One entry per KPI column in the input data.
+first_run_lookback_days: 1     # on the very first run, only alert on the newest day
+kpis:
+  - name: revenue
+    column: revenue
+    severity: critical
+    detector:
+      method: seasonal_baseline   # weekly pattern: compare with the same weekday
+      season_length: 7
+      weeks: 6
+      threshold: 3.5
+  - name: orders
+    column: orders
+    detector:
+      method: rolling_zscore
+      window: 28
+      threshold: 3.0
+  - name: conversion_rate
+    column: conversion_rate
+    detector:
+      method: static_threshold    # business guard-rail
+      min_value: 0.02
+      max_value: 0.06
